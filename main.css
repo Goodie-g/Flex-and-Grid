@@ -1,0 +1,18 @@
+.parent {
+    display: flex;
+    flex-direction: row;
+    /*  */
+}
+
+.child {
+    flex: 1;
+    flex-shrink: 1;
+}
+
+.co {
+    color: red;
+}
+
+.f-2 {
+    flex: 2;
+}
